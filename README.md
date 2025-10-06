@@ -1,8 +1,6 @@
 Sistema de Cadastro de Funcionários
 
 Autor: Vinicius Barbosa
-Disciplina: Estrutura de Dados – Prof. Rodney
-Data: 24/09/2025
 
 Objetivo
 
